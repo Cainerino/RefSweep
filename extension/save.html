@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>RefSweep</title>
+<meta http-equiv="Content-Security-Policy" content="connect-src https://image.civitai.com https://image.civitai.red https://civitai.red https://blobs-b2.civitai.com https://i.pinimg.com">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="save.css"><script type="module" src="save.js"></script></head>
+<body><main>
+<header><img src="48.png" width="40" height="40" alt=""><b>RefSweep</b><small id="version"></small><span>THIS WINDOW</span></header>
+<h1>Save references</h1>
+<p id="summary" aria-live="polite">Checking open tabs…</p>
+<section><div class="line"><strong>Folder</strong><span id="folder">Choose Desktop → refs</span><button id="choose">Choose folder</button></div>
+<div class="line"><label><input id="includeCivitai" type="checkbox" checked> Civitai</label><span>civitai.red/images/123</span><b id="civitai">0</b></div>
+<div class="line"><label><input id="pins" type="checkbox"> Pinterest</label><span title="hu.pinterest.com, www.pinterest.com and pinterest.com">hu.pinterest.com/pin/123</span><b id="pinterest">Off</b></div>
+</section>
+<div class="actions"><button id="refresh">Rescan</button><button id="test" disabled title="Check the first image without writing any files">Test first</button><button id="go" disabled>Save images</button><button id="cancel" hidden>Stop</button></div>
+<progress id="progress" value="0" max="1" hidden></progress>
+<p id="notice" role="status">One image per ID. Existing files are kept. Leave this tab open while saving.</p>
+<ol id="report"></ol>
+</main></body></html>

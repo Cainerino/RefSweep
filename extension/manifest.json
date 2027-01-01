@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "RefSweep",
+  "description": "Save the main image from Civitai and optional Pinterest tabs in one window, including Hungarian Pinterest pins.",
+  "version": "1.1.0",
+  "permissions": ["scripting"],
+  "host_permissions": ["https://civitai.red/*", "https://image.civitai.com/*", "https://image.civitai.red/*"],
+  "optional_host_permissions": ["https://hu.pinterest.com/*", "https://www.pinterest.com/*", "https://pinterest.com/*", "https://i.pinimg.com/*"],
+  "action": {"default_title":"RefSweep • Save references from this window"},
+  "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+  "background": {"service_worker": "worker.js"},
+  "commands":{"_execute_action":{"suggested_key":{"default":"Alt+Shift+R"},"description":"Open RefSweep for this window"}}
+}
